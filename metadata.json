@@ -1,0 +1,6 @@
+{
+  "name": "AegisGate: Taint-Aware Guard for AI Agents",
+  "description": "Stops a hijacked AI agent before its tool call runs. Real-time taint tracking, lethal trifecta enforcement, canary tokens, ML injection detection, and hash-chained audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
